@@ -8,10 +8,10 @@
 
 SHA256: 52a4d88e1b4ce5982901ec8d1c857dac301e8d8187e8376d8581fe672821d4a7 - Raspbian-RPi-20170303.img
 
-SSH user: pi
+**SSH user:** pi
 
-Password: raspberry
+**SSH password:** raspberry
 
-Webgui user: admin
+**Webgui user:** admin
 
-Password: falcongate
+**Webgui password:** falcongate
