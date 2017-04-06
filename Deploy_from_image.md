@@ -35,3 +35,7 @@ Password: falcongate
 
 This configuration it's not mandatory but highly desired if you want to unleash FalconGate's full power.
 In order to obtain a free VirusTotal API key you must register at (https://www.virustotal.com/).
+
+**Important!**
+- Always change the default SSH password in your Raspberry Pi
+- Always regenerate the openssh-server certificates for SSH encryption
