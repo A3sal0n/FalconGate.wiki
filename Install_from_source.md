@@ -36,3 +36,7 @@ FalconGate was designed to work connected to a router over ethernet. It does not
 - Reboot your device to apply all the configuration changes
 
 - Login to FalconGate's web app and configure the email address(es) to be used as recipients for alerts and your VirusTotal API key
+
+**Important!**
+- Always change the default SSH password in your Raspberry Pi
+- Always regenerate the openssh-server certificates for SSH encryption
