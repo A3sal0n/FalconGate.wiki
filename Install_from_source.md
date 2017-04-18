@@ -20,11 +20,13 @@ $ sudo apt-get install git
 $ cd /opt
 $ sudo git clone https://github.com/A3sal0n/FalconGate.git
 ```
-- Run the installation script inside FalconGate's folder
+- Navigate to the install folder and run the correct installation script for your platform
 ```
-$ cd FalconGate/
+$ cd FalconGate/install/Ubuntu
 $ sudo python install.py
 ```
+Note: The README file for each platform contains some information on which specific OS and devices the install script has been tested.
+
 Now you can go for a walk and prepare a coffee or any other beverage of your choice because the installation usually takes some time. The script will print the progress to the console.
 
 The script should finish without issues if you're using the supported platforms. If you're attempting to install FalconGate experimentally to a new hardware platform/OS and you get some errors during the installation you could try to correct the issues manually and continue to execute the steps listed in the installation script.
