@@ -2,7 +2,7 @@
 
 ### Raspberry Pi 2 and 3:
 
-* [Raspbian-RPi-20170502.tar.gz](https://s3.eu-central-1.amazonaws.com/falcongate-images/Raspbian-RPi-20170502.tar.gz) (SHA256:f2eebb770b62be57ecd24ce88f379864961ee08bdbf0e1a8dbff17685148a5a8)
+* [Raspbian-RPi-20170502.tar.gz](https://s3.eu-central-1.amazonaws.com/falcongate-images/Raspbian-RPi-20170502.tar.gz) (SHA256:f2eebb770b62be57ecd24ce88f379864961ee08bdbf0e1a8dbff17685148a5a8) - ([release notes](https://github.com/A3sal0n/FalconGate/releases/tag/FG-20170505))
 
 Size: 4GB (uncompressed)
 
@@ -16,7 +16,7 @@ Webgui password: falcongate
 
 ### Pine A64+:
 
-* [Ubuntu-Armbian-Pine64-20170430.tar.gz](https://s3.eu-central-1.amazonaws.com/falcongate-images/Ubuntu-Armbian-Pine64-20170430.tar.gz) (SHA256:68dd87ca845d076b365c667cc4d3f4a3f4a4f265d1f2f49419f2fb6e1168d0aa)
+* [Ubuntu-Armbian-Pine64-20170705.tar.gz](https://s3.eu-central-1.amazonaws.com/falcongate-images/Ubuntu-Armbian-Pine64-20170705.tar.gz) (SHA256:88859cfa68df29c20322a4d064a5e8b067c8cecb4b39275d0820487c0ebdbb56) - ([release notes](https://github.com/A3sal0n/FalconGate/releases/tag/FG-20170705))
 
 Size: 4GB (uncompressed)
 
