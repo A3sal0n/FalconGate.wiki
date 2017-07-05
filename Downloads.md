@@ -2,7 +2,7 @@
 
 ### Raspberry Pi 2 and 3:
 
-* [Raspbian-RPi-20170502.tar.gz](https://s3.eu-central-1.amazonaws.com/falcongate-images/Raspbian-RPi-20170502.tar.gz) (SHA256:f2eebb770b62be57ecd24ce88f379864961ee08bdbf0e1a8dbff17685148a5a8) - ([release notes](https://github.com/A3sal0n/FalconGate/releases/tag/FG-20170505))
+* [Raspbian-RPi-20170705.tar.gz](https://s3.eu-central-1.amazonaws.com/falcongate-images/Raspbian-RPi-20170705.tar.gz) (SHA256:3349e949a0919fe282608edd665bc6004d5a6460d58b1e70270548e979f3d84d) - ([release notes](https://github.com/A3sal0n/FalconGate/releases/tag/FG-20170705))
 
 Size: 4GB (uncompressed)
 
