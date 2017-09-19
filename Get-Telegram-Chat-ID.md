@@ -4,4 +4,10 @@
 
 2. In the chat window in Telegram click on the "Start" button to initiate a conversation with the bot
 
-![Start chat with FalconGate_Bot](https://raw.githubusercontent.com/wiki/A3sal0n/FalconGate/img/Selection_051.png | width=300)
+![Start chat with FalconGate_Bot](https://raw.githubusercontent.com/wiki/A3sal0n/FalconGate/img/Selection_051.png)
+
+3. Send the command below to get the ID of the active chat
+
+`/get_my_id`
+
+![Send command get_my_id](https://raw.githubusercontent.com/wiki/A3sal0n/FalconGate/img/Selection_052.png)
