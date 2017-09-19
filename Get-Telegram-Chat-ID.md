@@ -11,3 +11,7 @@
 `/get_my_id`
 
 ![Send command get_my_id](https://raw.githubusercontent.com/wiki/A3sal0n/FalconGate/img/Selection_052.png)
+
+4. Copy the ID sent by the bot, insert it in the "Telegram Chat ID" field at the bottom of the configuration page in the admin web interface and click on "Save"
+
+![Send command get_my_id](https://raw.githubusercontent.com/wiki/A3sal0n/FalconGate/img/Selection_053.png)
