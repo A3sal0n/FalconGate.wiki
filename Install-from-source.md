@@ -4,9 +4,9 @@ Follow the steps below to configure your device and install FalconGate from this
 
 - Download and install the OS image to your Raspberry Pi or other device
 
-This is well documented in multiple sources out there. Use Raspbian's Jessie image from the location below:
+This is well documented in multiple sources in the Internet. For Raspberry Pi Use Raspbian's image from the location below:
 
-http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip
+http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-09-08/2017-09-07-raspbian-stretch.zip
 
 - Connect to your device via SSH
 ```
@@ -23,10 +23,19 @@ $ cd /opt
 $ sudo git clone https://github.com/A3sal0n/FalconGate.git
 ```
 - Navigate to the install folder and run the correct installation script for your platform
+
+Raspbian:
+```
+$ cd FalconGate/install/Raspbian
+$ sudo python install.py
+```
+
+Ubuntu:
 ```
 $ cd FalconGate/install/Ubuntu
 $ sudo python install.py
 ```
+
 Note: The README file for each platform contains some information on which specific OS and devices the install script has been tested.
 
 Now you can go for a walk and prepare a coffee or any other beverage of your choice because the installation usually takes some time. The script will print the progress to the console.
