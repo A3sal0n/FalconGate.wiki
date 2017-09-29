@@ -2,11 +2,11 @@
 
 This is the fastest way to get FalconGate up and running in your network. 
 
-- Download the correct system image for your device from the [downloads page](https://github.com/A3sal0n/FalconGate/wiki/Downloads).
+1. Download the correct system image for your device from the [downloads page](https://github.com/A3sal0n/FalconGate/wiki/Downloads).
 
-- Extract the image to a folder in your computer.
+2. Extract the image to a folder in your computer.
 
-- Write the image to your SD card.
+3. Write the image to your SD card.
 
 You can use the guides below as reference for Raspberry Pi:
 
@@ -16,26 +16,79 @@ You can use the guides below as reference for Raspberry Pi:
 
 [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 
-- Insert the SD card in your device and plug it to any available ethernet port in your router.
+4. Insert the SD card in your device and connect it to the Ethernet port in your laptop or desktop computer
 
-- Power on your device and wait few minutes until it will acquire the correct configuration for your network.
+*Note: This step is not required if your network is in the IP range 192.168.0.X and you don't have any device with static IP assigned to 192.168.0.2. If this is the case you can jump to step number 10* 
 
-- Login to your router and disable its DHCP server function
+5. Power on your device and wait few minutes until it boots and the Ethernet interface in the laptop will acquire an IP address from the FalconGate device
 
-- Login to FalconGate's web app and configure the email address(es) to be used as recipients for alerts and your VirusTotal API key
+6. Login to your FalconGate device (192.168.0.2) over SSH to configure it
+
+
+In a Linux system:
+`$ ssh pi@192.168.0.2`
+
+In Windows use an SSH client like [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+Use the credentials below to connect:
+
+Username: pi 
+Password: raspberry
+
+7. Edit the file /etc/network/interfaces
+
+Open the file in the editor.
+
+`$ sudo nano /etc/network/interfaces`
+
+Change the existing values of IP address, netmask and gateway of "eth0" for the correct values for your network.
+
 ```
-https://[FalconGate IP address]
+auto eth0
+iface eth0 inet static
+    address <NEW IP ADDRESS>
+    netmask <NEW NETWASK>
+    gateway <NEW GATEWAY>
+```
+
+Save the file and exit (Ctrl+O, Enter, Ctrl+X)
+
+8. Edit the file /etc/dnsmasq.conf
+
+Open the file in the editor.
+
+`$ sudo nano /etc/dnsmasq.conf`
+
+- Locate the line starting with "listen-address=" and update the value of the IP address to the new IP assigned to the interface eth0 in step 7.
+
+- Locate the line starting with "dhcp-range=" and update the values of the starting IP and ending IP to new IP addresses based on the network mask configured in step 7.
+ 
+- Locate the line starting with "dhcp-option=" and change the value of the IP address to the new IP assigned to the interface eth0 in step 7.
+
+Save the file and exit (Ctrl+O, Enter, Ctrl+X)
+
+9. Power off your device
+
+`$ sudo poweroff`
+
+10. Connect to your network router and disable its DHCP function
+
+11. Connect your FalconGate device to an empty Ethernet port in the router
+
+12. Power on your FalconGate device
+
+13. Login to your device's admin web interface and configure your FalconGate API key (if you requested it) and other important parameters
+
+```
+https://<FalconGate IP address>]
 Username: admin
 Password: falcongate
 ```
-*Usually FalconGate will assign to its administration interface an IP ending in ".2" (e.g. 192.168.0.2) which is derived from the network's gateway IP*
-*Change the default password after the first logon to the application*
 
-- Navigate to the "Configuration" page and fill in the correct fields
-
-This configuration it's not mandatory but highly desired if you want to unleash FalconGate's full power.
-In order to obtain a free VirusTotal API key you must register at (https://www.virustotal.com/).
+*We strongly advise to change the default password after the first logon to the application*
 
 **Important!**
+
 - Always change the default SSH password in your Raspberry Pi
+
 - Always regenerate the openssh-server certificates for SSH encryption
