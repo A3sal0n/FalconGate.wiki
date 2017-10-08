@@ -67,17 +67,27 @@ Open the file in the editor.
 
 Save the file and exit (Ctrl+O, Enter, Ctrl+X)
 
-9. Power off your device
+9. Edit the file /etc/nginx/sites-available/default
+
+Open the file in the editor.
+
+`$ sudo nano /etc/nginx/sites-available/default`
+
+- Locate the two lines starting with "listen" and replace the IP address "192.168.0.2" by the IP you want to assign to your device.
+
+Save the file and exit (Ctrl+O, Enter, Ctrl+X)
+
+10. Power off your device
 
 `$ sudo poweroff`
 
-10. Connect to your network router and disable its DHCP function
+11. Connect to your network router and disable its DHCP function
 
-11. Connect your FalconGate device to an empty Ethernet port in the router
+12. Connect your FalconGate device to an empty Ethernet port in the router
 
-12. Power on your FalconGate device
+13. Power on your FalconGate device
 
-13. Login to your device's admin web interface and configure your FalconGate API key (if you requested it) and other important parameters
+14. Login to your device's admin web interface and configure your FalconGate API key (if you requested it) and other important parameters
 
 ```
 https://<FalconGate IP address>]
