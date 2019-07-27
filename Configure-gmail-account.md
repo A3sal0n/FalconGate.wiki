@@ -1,4 +1,4 @@
-This page explains how to configure a dedicated Gmail account for email alerting in Falcongate
+### Configure a dedicated Gmail account for email alerting with Falcongate
 
 1. Create a new Gmail account or login to your existing account
 
