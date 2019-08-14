@@ -14,12 +14,12 @@ Before installing Falcongate a freshly installed Ubuntu 18.04 system is required
 - Execute the command below to install Falcongate
  
 ```
-$ curl https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_attached.sh | sudo bash -s <FIRST INTERFACE> <SECOND INTERFACE>
+$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_attached.sh) <FIRST INTERFACE> <SECOND INTERFACE>" root  
 ```
 See the example below:
 
 ```
-$ curl https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_attached.sh | sudo bash -s enp0s3 enp0s8
+$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_attached.sh) enp0s3 enp0s8" root
 ```
 Follow the steps required during the installation.
 
@@ -36,12 +36,12 @@ $ sudo shutdown -r now
 - Execute the command below to install Falcongate
  
 ```
-$ curl https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_router.sh | sudo bash -s <FIRST INTERFACE> <SECOND INTERFACE>
+$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_router.sh) <FIRST INTERFACE> <SECOND INTERFACE>" root
 ```
 See the example below:
 
 ```
-$ curl https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_router.sh | sudo bash -s enp0s3 enp0s8
+$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_router.sh) enp0s3 enp0s8" root
 ```
 
 Follow the steps required during the installation.
