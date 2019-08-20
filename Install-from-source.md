@@ -7,44 +7,21 @@ Before installing Falcongate a freshly installed Ubuntu 18.04 system is required
 - Ubuntu 18.04
 - The device must have 2 physical or virtual Ethernet interfaces available
 
-#### Install Falcongate as a device attached to a router
+#### Install Falcongate in attached or router mode
 
 - Login over SSH to the newly installed system
 
-- Execute the command below to install Falcongate
+- Execute the commands below to install Falcongate
  
 ```
-$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_attached.sh) <FIRST INTERFACE> <SECOND INTERFACE>" root  
-```
-See the example below:
-
-```
-$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_attached.sh) enp0s3 enp0s8" root
-```
-Follow the steps required during the installation.
-
-- Restart device after the installation has been completed
-
-```
-$ sudo shutdown -r now
+$ wget https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install.sh
+$ chmod +x easy_install.sh
+$ sudo ./easy_install.sh  
 ```
 
-#### Install Falcongate as a router
+- Follow the steps required during the installation.
 
-- Login over SSH to the newly installed system
-
-- Execute the command below to install Falcongate
- 
-```
-$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_router.sh) <FIRST INTERFACE> <SECOND INTERFACE>" root
-```
-See the example below:
-
-```
-$ sudo su -c "bash <(wget -qO- https://raw.githubusercontent.com/A3sal0n/FalconGate/master/install/Ubuntu/easy_install_router.sh) enp0s3 enp0s8" root
-```
-
-Follow the steps required during the installation.
+- Disable the DHCP server in your home router if you install Falcongate in the attached mode
 
 - Restart device after the installation has been completed
 
