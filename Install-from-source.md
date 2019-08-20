@@ -21,7 +21,7 @@ $ sudo ./easy_install.sh
 
 - Follow the steps required during the installation.
 
-- Disable the DHCP server in your home router if you install Falcongate in the attached mode
+- Do not forget to disable the DHCP server in your home router if you installed Falcongate in the attached mode
 
 - Restart device after the installation has been completed
 
